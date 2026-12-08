@@ -1,1 +1,73 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>StoS Games</title></head><body style="font-family:system-ui;max-width:640px;margin:40px auto"><h1>StoS Games</h1><p>Crane Yard: <a href="https://play.google.com/store/apps/details?id=com.stosllc.craneyard">Google Play</a> · <a href="/craneyard-privacy/">Privacy policy</a></p><p>Contact: stosllc@gmail.com</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StoS Games</title>
+<meta name="description" content="Small, friendly mobile games by StoS Games. Crane Yard is out on Google Play.">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6577; --bg:#f4f1ea; --card:#fff; --accent:#f2b705; --ease-out:cubic-bezier(0.23,1,0.32,1); }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  .wrap { max-width:880px; margin:0 auto; padding:40px 20px 56px; }
+  header h1 { margin:0; font-size:28px; letter-spacing:-0.02em; }
+  header p { margin:6px 0 0; color:var(--muted); }
+  .game { margin-top:32px; background:var(--card); border-radius:20px; overflow:hidden; box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06); }
+  .feature { display:block; width:100%; height:auto; aspect-ratio:1024/500; object-fit:cover; }
+  .body { padding:24px; }
+  .title { display:flex; gap:16px; align-items:center; }
+  .title img { width:72px; height:72px; border-radius:16px; }
+  .title h2 { margin:0; font-size:24px; }
+  .title span { color:var(--muted); font-size:14px; }
+  .body > p { margin:16px 0 0; max-width:60ch; }
+  ul { margin:12px 0 0; padding-left:20px; color:var(--muted); }
+  .shots { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:20px; }
+  .shots img { width:100%; height:auto; aspect-ratio:9/16; object-fit:cover; border-radius:12px; background:#e9e5dc; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:24px; }
+  .btn { display:inline-block; padding:12px 20px; border-radius:12px; background:var(--ink); color:#fff; text-decoration:none; font-weight:600; transition:transform 160ms var(--ease-out); }
+  .btn:active { transform:scale(0.97); }
+  .link { color:var(--muted); font-size:14px; }
+  footer { margin-top:32px; color:var(--muted); font-size:14px; }
+  a { color:inherit; }
+  @media (max-width:560px) { .shots { grid-template-columns:repeat(3,1fr); gap:8px; } .body { padding:18px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>StoS Games</h1>
+    <p>Small, friendly games for your phone.</p>
+  </header>
+
+  <article class="game">
+    <img class="feature" src="img/craneyard-feature.jpg" alt="Crane Yard: a harbor crane loading colorful containers onto a ship" width="1024" height="500">
+    <div class="body">
+      <div class="title">
+        <img src="img/craneyard-icon.png" alt="" width="72" height="72">
+        <div>
+          <h2>Crane Yard</h2>
+          <span>Puzzle · Android · Free</span>
+        </div>
+      </div>
+      <p>Run the harbor crane: load matching containers onto ships and clear the yard. Only the color the ship asks for goes aboard, and the quay has just five spots, so plan every move.</p>
+      <ul>
+        <li>One-tap controls, deep planning</li>
+        <li>Endless levels, from easy to brain-bending</li>
+        <li>Plays offline</li>
+      </ul>
+      <div class="shots">
+        <img src="img/craneyard-shot1.jpg" alt="Crane Yard gameplay" loading="lazy" width="540" height="960">
+        <img src="img/craneyard-shot2.jpg" alt="Loading a ship" loading="lazy" width="540" height="960">
+        <img src="img/craneyard-shot3.jpg" alt="Level complete" loading="lazy" width="540" height="960">
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.stosllc.craneyard">Get it on Google Play</a>
+        <a class="link" href="/craneyard-privacy/">Privacy policy</a>
+      </div>
+    </div>
+  </article>
+
+  <footer>Contact: <a href="mailto:stosllc@gmail.com">stosllc@gmail.com</a></footer>
+</div>
+</body>
+</html>
